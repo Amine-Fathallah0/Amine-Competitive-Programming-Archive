@@ -28,6 +28,12 @@ Check out my Codeforces profile to see my full competition history and performan
 ## 📁 Folder Structure
 Each file is named to reflect the contest and problem it belongs to. Feel free to explore and use them for learning or inspiration.
 
+## 🧩 About `template.cpp`
+
+The `template.cpp` file contains the base template I currently use for most of my competitive programming submissions. It includes common headers, macros, and utility functions that help speed up my coding during contests.
+
+I started out without using any template at all, but as I've progressed, I've built this up to suit my workflow. It's still evolving and will definitely get improved over time as I encounter new patterns and needs.
+
 ## ⚠️ Disclaimer
 Please **do not plagiarize**. These solutions are meant for learning and self-improvement. Use them responsibly!
 
